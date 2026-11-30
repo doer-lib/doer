@@ -8,7 +8,7 @@ Tests are organized into several levels, each targeting a specific system under 
 |---|---|---|---|
 | Unit | Tests run the library's own code in the test JVM, without annotation processing. | `DoerServiceTest` | `com.doer` |
 | SQL | Tests execute both library-provided and processor-generated SQL against a PostgreSQL Testcontainer using a test application compiled with the built library's annotation processor. | `DoerServiceJdbcITCase` | `com.doer` |
-| Annotation processing | Compile test code with `javac` and `DoerProcessor`, checking compiler messages, generated files, and compiled code execution. | `GeneratorITCase`, `GeneratorErrorsITCase` | `com.doer.processor` |
+| Annotation processing | Tests compile code snippets with `javac` and `DoerProcessor`, checking compiler messages, generated files, and execution of the compiled code. | `GeneratorITCase`, `GeneratorErrorsITCase` | `com.doer.processor` |
 | Generated code, build tools | The Transit Sims test application, with beans manually wired by Main, is built with each build tool and run in a separate JVM. | `JavacGeneratedCodeITCase`, `MavenGeneratedCodeITCase` | `com.doer.generatedcode` |
 | Generated code, runtimes | The same checks are performed on Transit Sims deployed to each runtime. | `GeneratedCodeE2E` | `com.doer.generatedcode` |
 | Runtime Functional Tests | Verify that the deployed application correctly handles transactions, exceptions, concurrent task execution, REST requests, and runtime restarts. | `TransactionsE2E`, `ConcurrencyE2E` | `com.doer.e2e` |
