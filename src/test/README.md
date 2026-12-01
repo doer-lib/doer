@@ -19,7 +19,7 @@ Tests are organized into several levels, each targeting a specific system under 
 |---|---|---|
 | `*Test` | Surefire, `mvn test` | Job `java-compatibility` — JDK 17, 21, 25, 27 |
 | `*ITCase` | Failsafe, `mvn verify` — a separate JVM per test class | Job `java-compatibility` — JDK 17, 21, 25, 27 |
-| `*E2E` | Failsafe, `e2e` profile: `mvn verify -Ddoer.e2e.runtime=<runtime>` — tests run against the deployed application | Job `runtime-e2e` — `Quarkus`, `Spring` `Boot`, `WildFly`, Open Liberty, Jetty, Helidon |
+| `*E2E` | Failsafe, `e2e` profile: `mvn verify -Ddoer.e2e.runtime=<runtime>` — tests run against the deployed application | Job `runtime-e2e` — _Quarkus_, _Spring Boot_, _WildFly_, _Open Liberty_, _Jetty_, _Helidon_ |
 
 ## Test helpers
 
