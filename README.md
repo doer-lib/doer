@@ -96,4 +96,14 @@ Video tutorials are available on YouTube (https://www.youtube.com/@DoerLib), wit
 
 ## Development
 
-Contributions and feedback are welcome! Feel free to open an issue or submit a pull request.
+See [src/test/README.md](src/test/README.md) for an overview of the test structure and instructions on running tests.
+
+**TL;DR**
+
+```bash
+mvn test       # Unit tests
+mvn verify     # Unit + integration tests
+mvn verify -Ddoer.e2e.runtime=quarkus  # E2E tests
+```
+
+Contributions and feedback are welcome. Feel free to open an issue or submit a pull request.
